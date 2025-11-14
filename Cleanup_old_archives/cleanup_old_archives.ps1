@@ -1,0 +1,1 @@
+Get-ChildItem "D:\Backup_databases\*.bak" | Where-Object { $_.LastWriteTime -lt (Get-Date).AddDays(-15) } | Remove-Item
